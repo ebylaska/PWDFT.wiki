@@ -2,13 +2,23 @@ Welcome to the PWDFT wiki!
 
 Ok
 
+# aaa
 module purge
+
 module restore
+
 module load cray-libpals/1.2.12 cray-pals/1.2.12 append-deps/default prepend-deps/default libfabric/1.15.2.0
-module load oneapi/eng-compiler/2023.05.15.007 
+
+module load oneapi/eng-compiler/2023.05.15.003
+
 module load intel_compute_runtime/release/agama-devel-627
+
 module load mpich/52.2/icc-all-pmix-gpu
+
 module load spack cmake
+
+
+
 
 # Timings
 
@@ -29,14 +39,8 @@ mpiexec -n 96 --ppn 96  --env OMP_NUM_THREADS=1 gpu_tile_compact.sh ../../build_
 | SYCL        | 24     | 
 | SYCL        | 48     | 9.357e-01 | 2.749e-01 | 4.026e-02 | 8.584e-03 | 5.168e-01 | 4.718e-03 |  |
 | SYCL        | 64     | 8.649e-01 | 3.305e-01 | 4.270e-02 | 1.512e-02 | 4.137e-01 | 5.813e-03 |  |
-| SYCL        | 96    |
+| SYCL        | 96     | 9.893e-01 | 4.708e-01 | 5.608e-02 | 8.433e-03 | 3.352e-01 | 4.620e-03 |  |
 
 
-module purge
-module restore
-module load cray-libpals/1.2.12 cray-pals/1.2.12 append-deps/default prepend-deps/default libfabric/1.15.2.0
-module load oneapi/eng-compiler/2023.05.15.007 
-module load intel_compute_runtime/release/agama-devel-627
-module load mpich/52.2/icc-all-pmix-gpu
-module load spack cmake
+
  
