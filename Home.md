@@ -2,55 +2,34 @@ Welcome to the PWDFT wiki!
 
 Ok
 
+
 # Timings
-## laptop timings
-| machine     | ncpus  |   cputime | non-local |       ffm |       fmf |       fft | diagonalize |  mmm_mult |
-| :----:      | :----: |       ---:|        --:|        --:|        --:|      ---: |          --:|        --:|
-| **QA/CCO-Cu_surface**
-| mac-m1      | 1      | 4.763e+01 | 1.413e+01 | 1.794e+01 | 1.217e+01 | 1.353e+00 | 3.725e-02 | 1.642e-01 |
-| mac-m1      | 2      | 2.523e+01 | 7.349e+00 | 9.440e+00 | 6.547e+00 | 7.941e-01 | 4.310e-02 | 1.684e-01 |
-| mac-m1      | 4      | 1.405e+01 | 3.887e+00 | 4.742e+00 | 4.125e+00 | 4.404e-01 | 4.183e-02 | 1.715e-01 |
-| mac-m1      | 6      | 1.018e+01 | 2.415e+00 | 3.311e+00 | 3.449e+00 | 3.274e-01 | 4.599e-02 | 1.785e-01 |
-| mac-m1      | 8      | 8.539e+00 | 1.848e+00 | 2.417e+00 | 3.187e+00 | **2.792e-01** | 4.307e-02 | 1.605e-01 |
-|      |      |  |  |  |  |  |  | |
-| WE45090     | 1      | 2.786e+01 | 1.298e+01 | 6.825e+00 | 4.932e+00 | 2.154e+00 | 6.489e-03 | 7.100e-02 |
-| WE45090     | 2      | 1.514e+01 | 6.859e+00 | 3.674e+00 | 2.543e+00 | 1.136e+00 | 6.998e-03 | 7.448e-02 |
-| WE45090     | 4      | 1.055e+01 | 4.408e+00 | 2.725e+00 | 1.775e+00 | 6.635e-01 | 6.676e-03 | 9.022e-02 |
-| WE45090     | 6      | 9.858e+00 | 3.886e+00 | 2.660e+00 | 1.709e+00 | 4.967e-01 | 7.285e-03 | 8.899e-02 |
-| WE45090     | 8      | 9.450e+00 | 3.542e+00 | 2.594e+00 | 1.669e+00 | 4.279e-01 | 7.650e-03 | 9.845e-02 |
-|      |      |  |  |  |  |  |  | |
-| WE45090-GPU | 1      | 4.773e+00 | 1.140e+00 | 7.054e-01 | 2.313e-01 | 2.481e+00 | 6.870e-03 | 7.225e-02 |
-| **WE45090-GPU** | 2  | 4.387e+00 | 1.037e+00 | 9.929e-01 | 2.427e-01 | 1.911e+00 | 7.432e-03 | 7.679e-02 |
-| WE45090-GPU | 4      | 4.164e+00 | 9.757e-01 | 9.960e-01 | 2.452e-01 | 1.667e+00 | 8.277e-03 | 8.771e-02 |
-| WE45090-GPU | 6      | 4.765e+00 | 1.076e+00 | 8.142e-01 | 2.564e-01 | 2.217e+00  | 7.819e-03 | 1.044e-01 |
-| WE45090-GPU | 8      |  |  |  |  |  |    |  |
-|      |      |  |  |  |  |  |  | |
-| WE45090-nwchem | 8   | 5.194e+00 |  |  |  |  |    |  |
-|      |      |  |  |  |  |  |  | |
-| perlmutter-GPU | 1   | 2.924e+00 | 3.580e-01 | 3.084e-02 | 3.595e-02 | 2.188e+00 | 6.219e-03  |  |
-| perlmutter-GPU | 2   | 1.639e+00 | 2.246e-01 | 2.258e-02 | 2.222e-02 | 1.219e+00 | 5.878e-03  |  |
-| perlmutter-GPU | 3   | 1.246e+00 | 1.575e-01 | 2.566e-02 | 1.520e-02 | 9.523e-01 | 4.568e-03  |  |
-| perlmutter-GPU | 4   | 1.080e+00 | 1.657e-01 | 1.588e-02 | 1.874e-02 | 7.948e-01 | 6.037e-03  |  |
-|      |      |  |  |  |  |  |  | |
-| perlmutter-CPU | 1   | 1.750e+01 | 7.615e+00 | 4.218e+00 | 2.856e+00 | 2.000e+00 | 5.851e-03 |  |
-| perlmutter-CPU | 2   | 1.018e+01 | 3.822e+00 | 2.135e+00 | 1.371e+00 | 2.127e+00 | 6.039e-03 |  |
-| perlmutter-CPU | 3   | 6.945e+00 | 2.520e+00 | 1.351e+00 | 9.250e-01 | 1.499e+00 | 6.011e-03 |  |
-| perlmutter-CPU | 4   | 5.765e+00 | 2.103e+00 | 1.067e+00 | 7.114e-01 | 1.254e+00 | 6.465e-03 |  |
-| perlmutter-CPU | 6   | 3.753e+00 | 1.138e+00 | 6.549e-01 | 3.859e-01 | 8.889e-01 | 6.006e-03 |  |
-| perlmutter-CPU | 8   | 2.739e+00 | 8.779e-01 | 5.078e-01 | 2.521e-01 | 4.427e-01 | 6.179e-03 |  |
-| perlmutter-CPU | 16  | 1.789e+00 | 4.439e-01 | 2.408e-01 | 1.404e-01 | 3.154e-01 | 7.301e-03 |  |
-| perlmutter-CPU | 32  | 1.343e+00 | 2.417e-01 | 1.227e-01 | 7.259e-02 | 2.748e-01 | 7.184e-03 |  |
-| perlmutter-CPU | 64  | 1.126e+00 | 1.514e-01 | 9.311e-02 | 3.653e-02 | 1.691e-01 | 7.429e-03 |  |
-| perlmutter-CPU | 128 | 1.335e+00 | 1.298e-01 | 8.846e-02 | 2.510e-02 | 1.530e-01 | 9.429e-03 |  |
+
+### compile
+cmake -H. -Bbuild_sycl -DNWPW_SYCL=On -DCMAKE_CXX_COMPILER=dpcpp -DCMAKE_CXX_FLAGS="-Wno-deprecated-declarations -Wno-tautological-constant-compare" -DCMAKE_EXE_LINKER_FLAGS="-fsycl-max-parallel-link-jobs=5" ./Nwpw
+
+### running
+export MPIR_CVAR_ENABLE_GPU=0
+mpiexec -n 12 --ppn 12  --env OMP_NUM_THREADS=1 gpu_tile_compact.sh ../../build_sycl/pwdft cco-cu_surf30.nw
+mpiexec -n 96 --ppn 96  --env OMP_NUM_THREADS=1 gpu_tile_compact.sh ../../build_sycl/pwdft cco-cu_surf30.nw
 
 
-
-## CCO-surface30
+## CCO-surface30 - 10/06/2023
 | machine     | ncpus  |   cputime | non-local |       ffm |       fmf |       fft | diagonalize |  mmm_mult |
 | :----:      | :----: |       ---:|        --:|        --:|        --:|      ---: |          --:|        --:|
 | SYCL        | 6      |           |           |           |           |
 | SYCL.       | 12     |
 | SYCL        | 24     | 
-| SYCL        | 48     | 9.357e-01 | 2.748773e-01 | 4.026147e-02 | 8.584007e-03 | 5.167651e-01 | 4.717650e-03 |  |
-| SYCL        | 64     | 8.649e-01 | 3.305116e-01 | 4.269925e-02 | 1.511671e-02 | 4.136889e-01 | 5.813453e-03 |  |
+| SYCL        | 48     | 9.357e-01 | 2.749e-01 | 4.026e-02 | 8.584e-03 | 5.168e-01 | 4.718e-03 |  |
+| SYCL        | 64     | 8.649e-01 | 3.305e-01 | 4.270e-02 | 1.512e-02 | 4.137e-01 | 5.813e-03 |  |
+| SYCL        | 96    |
+
+
+module purge
+module restore
+module load cray-libpals/1.2.12 cray-pals/1.2.12 append-deps/default prepend-deps/default libfabric/1.15.2.0
+module load oneapi/eng-compiler/2023.05.15.007 
+module load intel_compute_runtime/release/agama-devel-627
+module load mpich/52.2/icc-all-pmix-gpu
+module load spack cmake
  
