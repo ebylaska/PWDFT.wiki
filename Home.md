@@ -17,9 +17,6 @@ module load mpich/52.2/icc-all-pmix-gpu
 
 module load spack cmake
 
-
-
-
 # Timings
 
 ### compile
