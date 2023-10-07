@@ -29,7 +29,7 @@ Directory: /home/bylaska/PWDFT3/QA/CCO-Cu_surface30
 | SYCL        | 64     | **8.649e-01** | 3.305e-01 | 4.270e-02 | 1.512e-02 | 4.137e-01 | 5.813e-03 |
 | SYCL        | 96     | 9.893e-01 | 4.708e-01 | 5.608e-02 | 8.433e-03 | **3.352e-01** | 4.620e-03 |
 
-The table presents the execution times for different numbers of CPU cores (ncpus) and various computational components. Notably, the table highlights performance improvements for specific configurations, as indicated by bold values.
+The table presents the total and component times for different numbers of CPU cores (ncpus). The optimal timings for each component are indicated by bold values.
 
 
 
