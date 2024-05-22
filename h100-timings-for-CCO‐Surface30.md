@@ -1,6 +1,8 @@
-## CCO-surface30 Timings - 5/21/2024
+## 5/21/2024 - CCO-surface30 Benchmark
 
 * This example is FFT dominant.
+
+**Date:** 5/21/2024
 
 **Directory:** /home/bylaska/PWDFT3/QA/CCO-Cu_surface30
 
