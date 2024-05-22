@@ -1,4 +1,4 @@
-## 5/21/2024 - CCO-surface50
+## 5/21/2024 - CCO-surface50 Benchmark
 
 * This example is FFT dominant.
 
@@ -40,4 +40,4 @@ The table contains performance timings for the computational task on the given m
 
 The table presents the total and component times for different numbers of CPU cores (ncpus). The optimal timings for each component are indicated by bold values.
 
-## 5/24/2024 - CCO-surface50
+## 5/24/2024 - CCO-surface50 Benchmark
