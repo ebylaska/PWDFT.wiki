@@ -35,7 +35,7 @@ The table contains performance timings for the computational task on the given m
 | SYCL        | 24     | 3.066e+00 | 4.563e-01 | 4.693e-02 | 1.231e-02 | 2.351e+00 | 3.308e-03 | 
 | SYCL        | 48     | 2.300e+00 | 4.931e-01 | 5.110e-02 | 1.410e-02 | 1.581e+00 | 4.477e-03 |  
 
-
+### CCO-surface50 Timings - 5/21/2024
 The table presents the total and component times for different numbers of CPU cores (ncpus). The optimal timings for each component are indicated by bold values.
 
 ## CCO-surface50 New Timings - 5/24/2024
