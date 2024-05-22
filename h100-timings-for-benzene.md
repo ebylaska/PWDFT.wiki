@@ -20,6 +20,7 @@ The table contains performance timings for the computational task on the given m
 Directory: /home/bylaska/PWDFT3/QA/benzene
 mpirun -np 1 ../../build_cuda/pwdft beznene.nw
 
+### GPU Timings Table ### 
 
 | machine     | nodes  | ncpus  |   cputime | non-local |       ffm |       fmf |       fft | diagonalize | 
 | :----:      | :----: | :----: |       ---:|        --:|        --:|        --:|      ---: |          --:|
