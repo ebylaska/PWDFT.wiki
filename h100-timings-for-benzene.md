@@ -1,7 +1,8 @@
-aaa
-## benzene Timings - 10/06/2023
+## 5/20/24 - Benzene Benchmark
 
 * This example is FFT dominant.
+
+**Date:** 5/20/24
 
 **Directory:** /home/bylaska/PWDFT3/QA/benzene
 
