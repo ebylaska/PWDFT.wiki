@@ -8,20 +8,19 @@ cutoff: wfnc=30 au, density=60 au
 
 ## Example: `distort.nw` – PWDFT Electron Density + Cube Output
 
-This input file performs a **plane-wave DFT** calculation using the PSPW module in NWChem, followed by generation of a total electron **valence density cube file** for visualization.
+This input file performs a **plane-wave DFT** calculation using the pwdft code (NWChemEx), followed by generation of a total electron **valence density cube file** for visualization.
 
 ---
 
 ### 🔧 Summary
 
-- **Code**: NWChem (PWDFT module)
+- **Code**: NWChemEx (PWDFT code)
 - **Task**: Energy gradient + cube file generation
 - **Goal**: Validate valence density output and enable isosurface visualization
 
 ---
 
 ### 📁 Input Structure
-
 
 
 ### 📁 Gaussian Cube File
