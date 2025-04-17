@@ -6,6 +6,29 @@ Directory: /home/bylaska/PWDFT/QA/Cube
 
 mpirun -np 1 ../../build_cuda2/pwdft distort.nw
 
+|Column | Meaning|
+|-- | --
+|machine | Name of the machine (Aurora)
+|nodes | Number of compute nodes
+|ngpus | Total GPUs (12 per node → 1 GPU/socket)
+|cputime | Total CPU-side runtime (seconds per step)
+|non-local | Non-local pseudopotential ops
+|ffm | tall skinny x tall skinny)
+|fmf | tall skinny x Mat
+|fft | Time spent in FFTs
+|diagonalize | Time spent in diagonalization / eigensolver
+
+
+Overview
+* FFT scaling saturates at ~6–8 nodes
+* Other operations (nonlocal ops, "ffm", "fmf") remain small and manageable
+* Suggests FFT and diagonalization are the dominant scaling bottlenecks
+* Entering the latency-dominated regime beyond 6 nodes 
+* At 6 nodes (72 GPUs), total time is ~6.5x faster than 1 node — very healthy
+* Diagonalization is still <10ms — you could consider overlap or GPU-native slvers here if it grows
+* FFT time doesn’t decrease further beyond 6 nodes — communication cost becomes dominant
+
+
 ### GPU Timings Table ### 
 
 | machine     | nodes  | ngpus  |   cputime | non-local |       ffm |       fmf |       fft | diagonalize | 
