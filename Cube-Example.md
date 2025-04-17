@@ -6,6 +6,8 @@ Directory: /home/bylaska/PWDFT/QA/Cube
 
 mpirun -np 1 ../../build_cuda2/pwdft distort.nw
 
+cutoff = wfnc=30 au, density=60 au
+
 |Column | Meaning|
 |-- | --
 |machine | Name of the machine (Aurora)
@@ -13,11 +15,10 @@ mpirun -np 1 ../../build_cuda2/pwdft distort.nw
 |ngpus | Total GPUs (12 per node → 1 GPU/socket)
 |cputime | Total CPU-side runtime (seconds per step)
 |non-local | Non-local pseudopotential ops
-|ffm | tall skinny x tall skinny)
+|ffm | tall skinny x tall skinny
 |fmf | tall skinny x Mat
 |fft | Time spent in FFTs
 |diagonalize | Time spent in diagonalization / eigensolver
-
 
 Overview
 * FFT scaling saturates at ~6–8 nodes
@@ -39,7 +40,7 @@ Overview
 | Aurora      | 4      | 48     | 1.965e+00 | 3.587e-02 | 1.788e-02 | 1.870e-02 | 4.631e-01 | 5.932e-03 |
 | Aurora      | 5      | 60     |  |  | |  |  |   |
 | Aurora      | 6      | 72     | 4.330e-01 | 6.061e-02 | 1.605e-02 | 1.502e-02 | 4.460e-01 | 5.916e-03 |
-| Aurora      | 7      | 84     |  | |  |  | |  |
+| Aurora      | 7      | 84     | 3.164e-01 | 1.735e-02 | 4.685e-03 | 5.957e-03 | 1.422e-01 | 1.805e-03 |
 | Aurora      | 8      | 96     | 3.700e-01 | 4.986e-02 | 1.871e-02 | 1.481e-02 | 4.893e-01 | 8.064e-03 |
 
 ![output](https://github.com/user-attachments/assets/9dfdf7f8-f736-40f9-bdb3-d8fa2cd06d24)
