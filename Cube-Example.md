@@ -6,6 +6,10 @@ mpirun -np 1 ../../build_cuda2/pwdft distort.nw
 
 cutoff: wfnc=30 au, density=60 au
 
+
+![valence_density](https://github.com/user-attachments/assets/a529fade-e723-459a-b326-f1c47100327b)
+
+
 |Column | Meaning|
 |-- | --
 |machine | Name of the machine (Aurora)
@@ -36,7 +40,7 @@ Overview
 | Aurora      | 2      | 24     | 1.906e+00 | 4.293e-02 | 1.713e-02 | 2.209e-02 | 5.783e-01 | 4.617e-03 |
 | Aurora      | 3      | 36     |  |  | | |  |  |
 | Aurora      | 4      | 48     | 1.965e+00 | 3.587e-02 | 1.788e-02 | 1.870e-02 | 4.631e-01 | 5.932e-03 |
-| Aurora      | 5      | 60     |  |  | |  |  |   |
+| Aurora      | 5      | 60     | 4.512e-01 | 4.256e-02 | 2.286e-02 | 2.160e-02 | 6.076e-01 | 8.305e-03 |
 | Aurora      | 6      | 72     | 4.330e-01 | 6.061e-02 | 1.605e-02 | 1.502e-02 | 4.460e-01 | 5.916e-03 |
 | Aurora      | 7      | 84     | 3.164e-01 | 1.735e-02 | 4.685e-03 | 5.957e-03 | 1.422e-01 | 1.805e-03 |
 | Aurora      | 8      | 96     | 3.700e-01 | 4.986e-02 | 1.871e-02 | 1.481e-02 | 4.893e-01 | 8.064e-03 |
