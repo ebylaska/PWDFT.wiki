@@ -1,12 +1,10 @@
 
 
-
-
 Directory: /home/bylaska/PWDFT/QA/Cube
 
 mpirun -np 1 ../../build_cuda2/pwdft distort.nw
 
-cutoff = wfnc=30 au, density=60 au
+cutoff: wfnc=30 au, density=60 au
 
 |Column | Meaning|
 |-- | --
@@ -34,7 +32,7 @@ Overview
 
 | machine     | nodes  | ngpus  |   cputime | non-local |       ffm |       fmf |       fft | diagonalize | 
 | :----:      | :----: | :----: |       ---:|        --:|        --:|        --:|      ---: |          --:|
-| Aurora      | 1      | 12     |  2.850e+00| 7.563e-02 | 2.511e-02 | 4.039e-02 | 1.264e+00 | 5.293e-03 |
+| Aurora      | 1      | 12     | 2.850e+00 | 7.563e-02 | 2.511e-02 | 4.039e-02 | 1.264e+00 | 5.293e-03 |
 | Aurora      | 2      | 24     | 1.906e+00 | 4.293e-02 | 1.713e-02 | 2.209e-02 | 5.783e-01 | 4.617e-03 |
 | Aurora      | 3      | 36     |  |  | | |  |  |
 | Aurora      | 4      | 48     | 1.965e+00 | 3.587e-02 | 1.788e-02 | 1.870e-02 | 4.631e-01 | 5.932e-03 |
