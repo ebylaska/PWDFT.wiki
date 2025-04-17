@@ -1,10 +1,35 @@
 
 
-Directory: /home/bylaska/PWDFT/QA/Cube
+Aurora Directory: /home/bylaska/PWDFT/QA/Cube
 
-mpirun -np 1 ../../build_cuda2/pwdft distort.nw
+```total 1615968
+-rw-r--r-- 1 bylaska users      52246 Apr 15 21:36 C.psp
+-rw-r--r-- 1 bylaska users       7781 Apr 15 21:32 cube1.nw
+-rw-r--r-- 1 bylaska users     136599 Apr 15 21:38 cube1.out
+-rw-r--r-- 1 bylaska users   24586666 Apr 15 21:36 C.vpp
+-rw-r--r-- 1 bylaska users       7763 Apr 16 21:37 distort.nw
+-rw-r--r-- 1 bylaska users     259494 Apr 16 23:58 distort.out12
+-rw-r--r-- 1 bylaska users     260152 Apr 16 23:28 distort.out24
+-rw-r--r-- 1 bylaska users     258092 Apr 17 02:03 distort.out36
+-rw-r--r-- 1 bylaska users     257648 Apr 16 23:07 distort.out48
+-rw-r--r-- 1 bylaska users     262023 Apr 17 01:46 distort.out60
+-rw-r--r-- 1 bylaska users     258010 Apr 17 00:14 distort.out72
+-rw-r--r-- 1 bylaska users     170194 Apr 17 01:15 distort.out84
+-rw-r--r-- 1 bylaska users     259154 Apr 17 00:32 distort.out96
+-rw-r--r-- 1 bylaska users      39212 Apr 15 21:36 H.psp
+-rw-r--r-- 1 bylaska users    9834810 Apr 15 21:36 H.vpp
+-rw-r--r-- 1 bylaska users      52208 Apr 15 21:36 N.psp
+-rw-r--r-- 1 bylaska users   24586666 Apr 15 21:36 N.vpp
+-rw-r--r-- 1 bylaska users      52248 Apr 15 21:36 O.psp
+-rw-r--r-- 1 bylaska users   24586666 Apr 15 21:36 O.vpp
+drwxr-xr-x 2 bylaska users      12288 Apr 17 02:03 perm
+-rw-r--r-- 1 bylaska users      61050 Apr 16 01:02 pwdft.json
+-rw-r--r-- 1 bylaska users 1504678024 Apr 16 01:16 pwdft.movecs
+-rw-r--r-- 1 bylaska users      91325 Apr 15 21:36 Zn.psp
+-rw-r--r-- 1 bylaska users   63924778 Apr 15 21:36 Zn.vpp
+```
 
-cutoff: wfnc=30 au, density=60 au
+
 
 ## Example: `distort.nw` – PWDFT Electron Density + Cube Output
 
@@ -21,7 +46,8 @@ This input file performs a **plane-wave DFT** calculation using the pwdft code (
 ---
 
 ### 📁 Input Structure
-
+cutoff: wfnc=30 au, density=60 au
+mpirun -np 1 ../../build_cuda2/pwdft distort.nw
 
 ### 📁 Gaussian Cube File
 ![valence_density](https://github.com/user-attachments/assets/a529fade-e723-459a-b326-f1c47100327b)
